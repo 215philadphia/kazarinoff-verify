@@ -1,0 +1,4 @@
+5bf6d62333e61633422d96e696983fb0ccf0e098efb882cc99876f9b1a39f780  km11.cpp
+280c9b4b19af6965bfea4ba05cef0f803fdc0be35860000a7311bd7bf4a03018  km11
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+flags: -O2 -ffp-contract=off

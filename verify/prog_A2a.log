@@ -1,0 +1,24 @@
+progress boxes 500000  done-volume 0.046757 of 0.162380 (28.795%)  fails 0  stack 13
+progress boxes 1000000  done-volume 0.047881 of 0.162380 (29.487%)  fails 0  stack 9
+resumed 11 boxes
+progress boxes 1500000  done-volume 0.048034 of 0.162380 (29.581%)  fails 0  stack 15
+progress boxes 2000000  done-volume 0.048107 of 0.162380 (29.626%)  fails 0  stack 13
+resumed 15 boxes
+progress boxes 2500000  done-volume 0.048197 of 0.162380 (29.682%)  fails 0  stack 13
+progress boxes 3000000  done-volume 0.057097 of 0.162380 (35.162%)  fails 0  stack 13
+resumed 13 boxes
+progress boxes 3500000  done-volume 0.057623 of 0.162380 (35.487%)  fails 0  stack 19
+progress boxes 4000000  done-volume 0.059980 of 0.162380 (36.938%)  fails 0  stack 11
+resumed 13 boxes
+progress boxes 4500000  done-volume 0.067099 of 0.162380 (41.322%)  fails 0  stack 15
+progress boxes 5000000  done-volume 0.076460 of 0.162380 (47.087%)  fails 0  stack 15
+resumed 15 boxes
+progress boxes 5500000  done-volume 0.076616 of 0.162380 (47.183%)  fails 0  stack 13
+progress boxes 6000000  done-volume 0.076703 of 0.162380 (47.237%)  fails 0  stack 13
+resumed 15 boxes
+progress boxes 6500000  done-volume 0.078364 of 0.162380 (48.260%)  fails 0  stack 13
+progress boxes 7000000  done-volume 0.079297 of 0.162380 (48.834%)  fails 0  stack 13
+resumed 15 boxes
+done-volume 0.162380 of 0.162380 (100.0000%)
+boxes 7190635 | invalid 33643 flat 7867 T 17818 C 96 M 213443 S 488 cert 3321963 | FAIL 0 (vol 0.000e+00) | unfinished stack 0
+FINISHED
