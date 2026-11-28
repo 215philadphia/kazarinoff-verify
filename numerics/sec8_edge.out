@@ -1,0 +1,31 @@
+{
+ "check": "edge",
+ "seed": 0,
+ "rows": [
+  {
+   "n": 3,
+   "min_edge_ratio": 2.8284271247486044,
+   "c_n_minus_1": 2.8284271247461903,
+   "holds": true
+  },
+  {
+   "n": 4,
+   "min_edge_ratio": 3.52641713473444,
+   "c_n_minus_1": 3.5117411896099826,
+   "holds": true
+  },
+  {
+   "n": 5,
+   "min_edge_ratio": 4.322447971173733,
+   "c_n_minus_1": 4.161938184941462,
+   "holds": true
+  },
+  {
+   "n": 6,
+   "min_edge_ratio": 5.848832689705166,
+   "c_n_minus_1": 4.791149476920072,
+   "holds": true
+  }
+ ],
+ "seconds": 70.7
+}

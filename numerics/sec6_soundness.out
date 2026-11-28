@@ -1,0 +1,16 @@
+{
+ "check": "soundness",
+ "seed": 0,
+ "shapes": 600,
+ "certified": 590,
+ "by_criterion": {
+  "T": 466,
+  "C": 128,
+  "M": 39,
+  "S": 1,
+  "ED2": 590
+ },
+ "violations": 0,
+ "min_ratio_certified": 3.0702624149280946,
+ "seconds": 35.4
+}

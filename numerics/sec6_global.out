@@ -1,0 +1,9 @@
+{
+ "check": "global",
+ "seed": 1,
+ "starts": 800,
+ "min_ratio": 2.8284271259330285,
+ "below_2sqrt2": 0,
+ "gap_to_2sqrt2": 1.186838183286909e-09,
+ "seconds": 670.5
+}

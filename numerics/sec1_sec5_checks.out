@@ -1,0 +1,19 @@
+{
+ "exterior_circumcenter_gaussian": 0.94467,
+ "exterior_circumcenter_uniform_cube": 0.92441,
+ "lemma54": {
+  "ell_coeff": 135.7645019878171,
+  "paper_ell": 135.8,
+  "mid_coeff": 519.7645019878171,
+  "paper_mid": 520,
+  "eta_coeff": 587.6467529817257,
+  "paper_eta": 588,
+  "V1V3_coeff": 1662.116015902537,
+  "paper_V1V3": 1663,
+  "V1V3_from_paper_eta_588": 1663.1151493507598,
+  "V1V4_coeff": 4701.174023853806,
+  "paper_V1V4": 4704,
+  "max_edge_coeff": 6363.290039756343,
+  "paper_bound": 6367
+ }
+}

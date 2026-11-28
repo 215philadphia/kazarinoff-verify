@@ -4,7 +4,7 @@ Interval-arithmetic verifier for the computer-assisted part of the proof of Kaza
 for every tetrahedron and every point P in it, the sum of the distances from P to the vertices is at least 2√2 times the sum of the distances from P to the faces.
 
 - Paper and archive: Jonathan Clark, *Kazarinoff's Tetrahedron Inequality: A Computer-Assisted Proof of the 1957 Conjecture on the Erdős–Mordell Inequality in Three Dimensions*, Zenodo, version 2, [doi:10.5281/zenodo.24633712](https://doi.org/10.5281/zenodo.24633712). All versions: [doi:10.5281/zenodo.24562651](https://doi.org/10.5281/zenodo.24562651).
-- The `verify/` folder is byte-identical to the contents of `kazarinoff_verify.tar.gz` in Zenodo version 2 (SHA-256 of the archive: `49b5c1c1235133594e246de20e90374703672df4eea4e72eb7bcfc4d5e7afae7`).
+- The `verify/` folder is byte-identical in Zenodo versions 2 and 3. Version 3's `kazarinoff_verify.tar.gz` adds `numerics/`; this repository holds both folders.
 
 **Status:** a claimed proof. It has not yet been independently reviewed or rerun.
 
@@ -19,6 +19,7 @@ for every tetrahedron and every point P in it, the sum of the distances from P t
 | `verify/jobs11.sh` | Runs one job with km11 |
 | `verify/j11/` | Reference output (`.out`) and progress log (`.err`) of all 80 jobs |
 | `verify/negtest.py` | Soundness tests: with the constant raised above the true minimum, the checker must refuse to certify |
+| `numerics/` | Scripts and outputs behind every numerical claim in the paper (Remark 3.3, the Section 6 table, Section 8). Evidence only, not part of the proof; see `numerics/README.md` |
 | `verify/jobs/`, `verify/prog_*.log`, `verify/runseg*.sh`, `verify/jobs.sh` | Material from earlier runs; not part of the 80-job result |
 
 ## How to check it

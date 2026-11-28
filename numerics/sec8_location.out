@@ -1,0 +1,15 @@
+{
+ "check": "location",
+ "seed": 0,
+ "samples": 600,
+ "counts": {
+  "vertex": 11,
+  "edge": 31,
+  "2-face": 255,
+  "3-face": 293,
+  "interior": 10
+ },
+ "solves_at_relaxed_tolerance": 5,
+ "skipped_solver_failure": 0,
+ "seconds": 3.2
+}

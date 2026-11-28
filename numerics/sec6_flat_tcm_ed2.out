@@ -1,0 +1,8 @@
+{
+ "check": "flat_tcm_ed2",
+ "seed": 0,
+ "starts_kept": 32,
+ "min_vol_over_diam3": 0.023473175493599858,
+ "lemma54_bound": 0.00015705983979896342,
+ "seconds": 846.7
+}

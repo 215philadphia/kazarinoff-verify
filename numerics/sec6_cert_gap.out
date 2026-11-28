@@ -1,0 +1,12 @@
+{
+ "check": "cert_gap",
+ "seed": 0,
+ "n_gap_gt_2e-7": 0,
+ "vertex_max_gap": 6.665721308252159e-10,
+ "shapes": 300,
+ "nonvertex": 286,
+ "vertex_minimizers": 14,
+ "max_gap": 5.00208763298815e-11,
+ "min_gap": -6.128431095930864e-14,
+ "seconds": 1.6
+}

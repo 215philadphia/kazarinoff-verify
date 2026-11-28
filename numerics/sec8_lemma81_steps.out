@@ -1,0 +1,13 @@
+[OK ] setup: angle at X equals alpha (law of sines placement)
+[OK ] setup: d(P,XA) = sin(alpha)
+[OK ] step 1: cos(psi) + cos(pi-psi) = 0 (symbolic)
+[OK ] step 2: AM-GM bound holds on samples
+[OK ] step 2: AM-GM gap = sin(a)*(1/sqrt(sin t) - s*sqrt(sin t))^2 (symbolic)
+[OK ] step 3: theta-terms rewrite (symbolic)
+[OK ] step 4: Cauchy-Schwarz bound on samples
+[OK ] step 5: 2s z - s^3 z = -s(mu-1) z (symbolic)
+[OK ] step 6: mu^3 - (1+mu)(mu-1)^2 = mu^2 + mu - 1 (symbolic)
+[OK ] step 6: mu^{3/2} - s(mu-1) z > 0 on samples
+[OK ] step 7: squared difference = mu(mu-1)(sqrt(mu) - s z)^2 (symbolic)
+[OK ] end-to-end: H >= 0 on 20000 samples (min 5.781e-04)
+ALL STEPS OK

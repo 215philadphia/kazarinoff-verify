@@ -1,0 +1,8 @@
+{
+ "check": "coverage",
+ "seed": 0,
+ "N": 3000,
+ "covered": 2895,
+ "fraction": 0.965,
+ "seconds": 123.6
+}
